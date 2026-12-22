@@ -1,0 +1,91 @@
+{
+  "username": "ankan288",
+  "headerName": "ANKAN",
+  "role": "Backend and AI/ML Developer",
+  "location": "Kolkata, India",
+  "about": [
+    {
+      "message": "feat: building interactive developer tools, ML models, and ML-powered apps",
+      "date": "2026-12"
+    },
+    {
+      "message": "docs: learning systems design, WebGPU shaders, edge runtimes, and advanced SQL",
+      "date": "2026-12"
+    },
+    {
+      "message": "release: shipped full-stack web apps with clean UI and real-time sync",
+      "date": "2026-11"
+    },
+    {
+      "message": "init: started building for the web with JavaScript and Node.js",
+      "date": "2024-01"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C++",
+    "SQL",
+    "Machine Learning",
+    "Deep Learning",
+    "Artificial Intelligence",
+    "Node.js",
+    "FastAPI",
+    "React.js",
+    "Next.js",
+    "REST API Development",
+    "Generative AI",
+    "LLM Agents",
+    "Data Analytics",
+    "Cybersecurity"
+  ],
+  "projects": [
+    {
+      "name": "Asklytics",
+      "link": "https://github.com/ankan288/Asklytics",
+      "description": "Open-source AI-powered data analytics SaaS to query data in plain English and generate charts.",
+      "language": "TypeScript",
+      "tags": ["ai", "analytics", "react"]
+    },
+    {
+      "name": "Netshield-triage",
+      "link": "https://github.com/ankan288/Netshield-triage",
+      "description": "Automated network security and threat triage tool for rapid incident analysis.",
+      "language": "Python",
+      "tags": ["cybersecurity", "triage", "ai"]
+    },
+    {
+      "name": "SwachhLens",
+      "link": "https://github.com/Mehbasu/SwachhLens",
+      "description": "AI-powered civic platform turning citizen waste photos into geo-tagged complaints using Gemini.",
+      "language": "JavaScript",
+      "tags": ["gemini", "ai", "civic-tech"]
+    },
+    {
+      "name": "NeuroLens-v2",
+      "link": "https://github.com/Saptarsha29/NeuroLens-v2",
+      "description": "AI-powered visual analysis and intelligent insights platform.",
+      "language": "Python",
+      "tags": ["ai", "ml", "python"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@ankan288",
+      "url": "https://github.com/ankan288",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/ankan-ghosh08",
+      "url": "https://www.linkedin.com/in/ankan-ghosh08/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "ankanghosh156@gmail.com",
+      "url": "mailto:ankanghosh156@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}
