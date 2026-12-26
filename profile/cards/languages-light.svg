@@ -163,7 +163,7 @@
     <rect x="104" y="170" width="20" height="20" rx="4" fill="#3178C6" class="anim-pop" style="animation-delay:0.725s"/>
     <rect x="128" y="170" width="20" height="20" rx="4" fill="#3178C6" class="anim-pop" style="animation-delay:0.740s"/>
     <rect x="152" y="170" width="20" height="20" rx="4" fill="#3178C6" class="anim-pop" style="animation-delay:0.755s"/>
-    <rect x="176" y="170" width="20" height="20" rx="4" fill="#3178C6" class="anim-pop" style="animation-delay:0.770s"/>
+    <rect x="176" y="170" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:0.770s"/>
     <rect x="200" y="170" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:0.785s"/>
     <rect x="224" y="170" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:0.800s"/>
     <rect x="248" y="170" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:0.815s"/>
@@ -201,7 +201,7 @@
     <rect x="56" y="266" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:1.295s"/>
     <rect x="80" y="266" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:1.310s"/>
     <rect x="104" y="266" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:1.325s"/>
-    <rect x="128" y="266" width="20" height="20" rx="4" fill="#3572A5" class="anim-pop" style="animation-delay:1.340s"/>
+    <rect x="128" y="266" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.340s"/>
     <rect x="152" y="266" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.355s"/>
     <rect x="176" y="266" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.370s"/>
     <rect x="200" y="266" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.385s"/>
@@ -212,16 +212,16 @@
     <rect x="80" y="290" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.460s"/>
     <rect x="104" y="290" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.475s"/>
     <rect x="128" y="290" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.490s"/>
-    <rect x="152" y="290" width="20" height="20" rx="4" fill="#F1E05A" class="anim-pop" style="animation-delay:1.505s"/>
+    <rect x="152" y="290" width="20" height="20" rx="4" fill="#563D7C" class="anim-pop" style="animation-delay:1.505s"/>
     <rect x="176" y="290" width="20" height="20" rx="4" fill="#563D7C" class="anim-pop" style="animation-delay:1.520s"/>
     <rect x="200" y="290" width="20" height="20" rx="4" fill="#563D7C" class="anim-pop" style="animation-delay:1.535s"/>
     <rect x="224" y="290" width="20" height="20" rx="4" fill="#563D7C" class="anim-pop" style="animation-delay:1.550s"/>
-    <rect x="248" y="290" width="20" height="20" rx="4" fill="#563D7C" class="anim-pop" style="animation-delay:1.565s"/>
+    <rect x="248" y="290" width="20" height="20" rx="4" fill="#E1141A" class="anim-pop" style="animation-delay:1.565s"/>
     
       <g class="anim-fade" style="animation-delay:0.25s">
         <rect x="304" y="82" width="14" height="14" rx="3.5" fill="#3178C6"/>
         <text x="328" y="94" font-size="13" font-weight="700" fill="#1E0B0C">TypeScript</text>
-        <text x="598" y="94" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">47%</text>
+        <text x="598" y="94" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">46%</text>
       </g>
     
     
@@ -243,6 +243,13 @@
         <rect x="304" y="190" width="14" height="14" rx="3.5" fill="#563D7C"/>
         <text x="328" y="202" font-size="13" font-weight="700" fill="#1E0B0C">CSS</text>
         <text x="598" y="202" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">4%</text>
+      </g>
+    
+    
+      <g class="anim-fade" style="animation-delay:0.65s">
+        <rect x="304" y="226" width="14" height="14" rx="3.5" fill="#E1141A"/>
+        <text x="328" y="238" font-size="13" font-weight="700" fill="#1E0B0C">Other</text>
+        <text x="598" y="238" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">1%</text>
       </g>
     
     <text x="150" y="324" text-anchor="middle" font-size="11" font-weight="400" fill="#7A5E5A">1 square = 1% (10x10 grid)</text>
